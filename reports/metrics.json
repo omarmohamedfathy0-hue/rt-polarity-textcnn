@@ -1,0 +1,52 @@
+{
+  "seed": 42,
+  "input_lines": {
+    "neg": 5331,
+    "pos": 5330
+  },
+  "examples": 10659,
+  "split_sizes": {
+    "train": 8527,
+    "validation": 1066,
+    "test": 1066
+  },
+  "vocabulary_size": 17170,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.731045990123326,
+      "validation_accuracy": 0.575984990619137
+    },
+    {
+      "epoch": 2,
+      "loss": 0.6604940268097805,
+      "validation_accuracy": 0.6078799249530957
+    },
+    {
+      "epoch": 3,
+      "loss": 0.6279771249054101,
+      "validation_accuracy": 0.624765478424015
+    },
+    {
+      "epoch": 4,
+      "loss": 0.5897524878443846,
+      "validation_accuracy": 0.649155722326454
+    }
+  ],
+  "best_epoch": 4,
+  "test_accuracy": 0.6575984990619137,
+  "labels": [
+    "negative",
+    "positive"
+  ],
+  "confusion": [
+    [
+      346,
+      187
+    ],
+    [
+      178,
+      355
+    ]
+  ]
+}
